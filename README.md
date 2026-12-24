@@ -43,14 +43,22 @@ The analysis combines Python-based data processing and exploratory analysis with
 
 "The findings are descriptive and do not establish that lockdown restrictions alone caused the observed changes."
 
+
 # Power BI Dashboard
 
-The interactive dashboard contains four pages:
+The interactive Power BI dashboard presents the key findings across four pages.
 
-1. Overview — Key pollution comparisons.
-2. Weekly Trends — Weekly pollution patterns across years.
-3. Cities and Stations — Station-level comparisons and geographical distribution.
-4. About the Study — Methodology, data-quality decisions and limitations.
+# 1. Overview
+![Overview Dashboard](images/1_overview.png)
+
+# 2. Weekly Trends
+![Weekly Trends Dashboard](images/2_weekly-trends.png)
+
+# 3. Cities and Stations
+![Cities and Stations Dashboard](images/3_cities-stations.png)
+
+# 4. About the Study
+![About the Study](images/4_About.png)
 
 # Tools & Technologies
 
