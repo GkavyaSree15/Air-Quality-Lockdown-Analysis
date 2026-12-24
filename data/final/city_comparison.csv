@@ -1,0 +1,9 @@
+city_name,parameter_name,median_2018,median_2019,median_2020,median_2021,median_2022,baseline,2020_change_pct,2021_change_pct,2022_change_pct,baseline_variation_pct,eligible_stations,2020_period,2021_period,2022_period
+Chennai,NO2,23.04,14.5,8.05,8.42,12.68,18.77,-57.1,-55.14,-32.47,-37.06,2,Lockdown,Second-wave,Post-lockdown
+Chennai,PM2.5,36.91,43.42,17.18,14.08,21.8,40.17,-57.23,-64.95,-45.73,17.63,2,Lockdown,Second-wave,Post-lockdown
+Delhi,NO2,51.82,54.7,20.51,34.96,51.23,53.26,-61.48,-34.35,-3.81,5.55,18,Lockdown,Second-wave,Post-lockdown
+Delhi,PM10,256.91,224.41,103.77,178.99,292.92,240.66,-56.88,-25.63,21.71,-12.65,15,Lockdown,Second-wave,Post-lockdown
+Delhi,PM2.5,97.06,88.96,43.94,65.29,95.15,93.01,-52.75,-29.8,2.3,-8.35,18,Lockdown,Second-wave,Post-lockdown
+Hyderabad,NO2,24.88,23.45,17.24,20.17,30.69,24.16,-28.63,-16.53,27.0,-5.76,3,Lockdown,Second-wave,Post-lockdown
+Hyderabad,PM10,93.86,113.66,64.07,84.71,107.87,103.76,-38.26,-18.36,3.96,21.09,3,Lockdown,Second-wave,Post-lockdown
+Hyderabad,PM2.5,36.41,37.12,25.74,32.49,38.64,36.76,-29.99,-11.62,5.11,1.93,3,Lockdown,Second-wave,Post-lockdown

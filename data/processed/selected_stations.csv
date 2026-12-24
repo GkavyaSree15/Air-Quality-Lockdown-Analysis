@@ -1,0 +1,34 @@
+station_id,station_name,city_name,source
+site_162,"BTM Layout, Bengaluru - CPCB",Bengaluru,cpcb_caaqm
+site_293,"Alandur Bus Depot, Chennai - CPCB",Chennai,cpcb_caaqm
+site_306,"Manali, Chennai - CPCB",Chennai,cpcb_caaqm
+site_288,"Velachery Res. Area, Chennai - CPCB",Chennai,cpcb_caaqm
+site_1420,"Ashok Vihar, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1560,"Bawana, Delhi - DPCC",Delhi,cpcb_caaqm
+site_103,"CRRI Mathura Road, Delhi - IITM",Delhi,cpcb_caaqm
+site_1421,"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1422,"Dwarka-Sector 8, Delhi - DPCC",Delhi,cpcb_caaqm
+site_106,"IGI Airport (T3), Delhi - IITM",Delhi,cpcb_caaqm
+site_114,"IHBAS, Dilshad Garden, Delhi - CPCB",Delhi,cpcb_caaqm
+site_1423,"Jahangirpuri, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1424,"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1425,"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,cpcb_caaqm
+site_122,"Mandir Marg, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1561,"Mundka, Delhi - DPCC",Delhi,cpcb_caaqm
+site_115,"NSIT Dwarka, Delhi - CPCB",Delhi,cpcb_caaqm
+site_1429,"Nehru Nagar, Delhi - DPCC",Delhi,cpcb_caaqm
+site_105,"North Campus, DU, Delhi - IITM",Delhi,cpcb_caaqm
+site_1428,"Okhla Phase-2, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1431,"Patparganj, Delhi - DPCC",Delhi,cpcb_caaqm
+site_125,"Punjabi Bagh, Delhi - DPCC",Delhi,cpcb_caaqm
+site_124,"R K Puram, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1430,"Rohini, Delhi - DPCC",Delhi,cpcb_caaqm
+site_113,"Shadipur, Delhi - CPCB",Delhi,cpcb_caaqm
+site_119,"Sirifort, Delhi - CPCB",Delhi,cpcb_caaqm
+site_1432,"Sonia Vihar, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1562,"Sri Aurobindo Marg, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1435,"Vivek Vihar, Delhi - DPCC",Delhi,cpcb_caaqm
+site_1434,"Wazirpur, Delhi - DPCC",Delhi,cpcb_caaqm
+site_199,"Bollaram Industrial Area, Hyderabad - TSPCB",Hyderabad,cpcb_caaqm
+site_262,"Central University, Hyderabad - TSPCB",Hyderabad,cpcb_caaqm
+site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,cpcb_caaqm
